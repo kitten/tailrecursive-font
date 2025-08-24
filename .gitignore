@@ -1,0 +1,70 @@
+### Light Table Rules ###
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+Icon
+._*
+
+## Glyphs
+UIState.plist
+# ar
+* (تم الحفظ تلقائيًا).glyphs
+* (تم الحفظ تلقائيًا).glyphspackage
+# cs
+* (automaticky uloženo).glyphs
+* (automaticky uloženo).glyphspackage
+# de
+* (Automatisch gesichert).glyphs
+* (Automatisch gesichert).glyphspackage
+# en
+* (Autosaved).glyphs
+* (Autosaved).glyphspackage
+# es
+* (guardado automáticamente).glyphs
+* (guardado automáticamente).glyphspackage
+# fr
+* (enregistré automatiquement).glyphs
+* (enregistré automatiquement).glyphspackage
+# it
+* (salvato automaticamente).glyphs
+* (salvato automaticamente).glyphspackage
+# ja
+*（自動保存）.glyphs
+*（自動保存）.glyphspackage
+# ko
+*(자동 저장됨).glyphs
+*(자동 저장됨).glyphspackage
+# pt
+* (Salvo Automaticamente).glyphs
+* (Salvo Automaticamente).glyphspackage
+# pt-PT
+* (guardado automaticamente).glyphs
+* (guardado automaticamente).glyphspackage
+# ru
+* (Автосохранение).glyphs
+* (Автосохранение).glyphspackage
+# tr
+* (Otomatik Kaydedildi).glyphs
+* (Otomatik Kaydedildi).glyphspackage
+# zh-Hans
+*（自动存储）.glyphs
+*（自动存储）.glyphspackage
+# zh-Hant
+*（已自動儲存）.glyphs
+*（已自動儲存）.glyphspackage
+
+## Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+### End of Light Table Rules ###
